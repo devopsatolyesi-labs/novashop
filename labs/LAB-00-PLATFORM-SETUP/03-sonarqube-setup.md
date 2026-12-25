@@ -18,17 +18,13 @@ Bu rehber, sunucunuzda hiçbir ön kurulum olmasa dahi sıfırdan adım adım So
 
 ## Ön Koşul 1: Docker ve Compose Kontrolü
 
-Docker ve Compose kurulu olmalıdır:
+Sıfır bir makinede Docker ve Compose'un kurulu olduğundan emin olun:
 
 ```bash
-docker --version
+sudo apt-get update
+sudo apt-get install -y ca-certificates curl docker.io docker-compose-plugin
+sudo usermod -aG docker $USER
 ```
-
-```bash
-docker compose version
-```
-
-Komutlar bulunamazsa [README](README.md) içindeki Adım 0.2'yi uygulayın. Docker CE kurulu bir makineye `docker.io` paketini kurmayın; apt Docker CE'yi kaldırır.
 
 ---
 
